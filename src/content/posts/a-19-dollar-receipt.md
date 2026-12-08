@@ -58,7 +58,7 @@ Then I zipped up the project with every password and key removed, wrote out a li
 
 Each round also found a bug in the previous round's fixes. The last one was small. If a post came back malformed, the loading animation could pulse forever instead of falling back to the Facebook button. ChatGPT reproduced it in a real browser, I fixed it and tested it, and both reviewers signed off. I ended up with 104 passing tests and a list of known limitations I chose to live with, written down where I'll find them later.
 
-Somewhere in the middle of all that, ChatGPT ran the numbers: $239.88 a year. Its advice, once the thing works, was to leave it alone and bank the savings. I intend to.
+The savings come to $228 a year. Somewhere in the middle of all that, ChatGPT's advice was to leave the thing alone once it works and bank the savings. I intend to.
 
 ## Half off, and a $0.99 answer
 
