@@ -160,7 +160,7 @@ Its cover is the picture at the top of this post.
 
 There was supposed to be a sixth track, *Joy to the World*.
 
-Suno keeps a small collection of public-domain holiday recordings, and each of these tracks started as a cover of one of them. A cover keeps the tune, and the way the words sit on the tune, and replaces everything else: the voice, the band, the feel. That's how the melodies stayed the ones you know.
+Suno keeps <a href="https://suno.com/blog/remix-the-holiday-classics-on-suno" target="_blank" rel="noopener">a small collection of public-domain holiday recordings</a>, and each of these tracks started as a cover of one of them. A cover keeps the tune, and the way the words sit on the tune, and replaces everything else: the voice, the band, the feel. That's how the melodies stayed the ones you know.
 
 The catch is that a cover also inherits its source's mistakes. Suno's *Joy to the World* rushes "Let every heart prepare Him room" into a single falling run, and every line after it lands a phrase early. It sounded wrong to me every time, through four rounds of trying to arrange around it.
 
@@ -199,5 +199,7 @@ The night starts with a crowd singing glory to the newborn King. It ends with on
 And I suspect the guest of honor would have felt perfectly at home.
 
 Merry Christmas, y'all.
+
+P.S. The history of the hymns themselves is in the first comment below.
 
 <p style="font-size: 0.82em; opacity: 0.75;"><em>The hymns are in the public domain. The arrangements and performances were generated with Suno at my direction, and the cover art is AI-generated.</em></p>
