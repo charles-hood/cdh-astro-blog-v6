@@ -60,7 +60,7 @@ But the chips they had were hobbled in exactly the place a storage and networkin
 
 So their engineers went to work on that. They found ways to overlap computation with communication, so the GPUs weren't sitting idle while data was in flight, and they cut down how much data had to travel between processors in the first place. Lower-precision math helped, and so did sparse architectures, where only part of the model is active for any given token.
 
-They even set aside part of each GPU's processing power just to manage communication.
+They even set aside about 15 percent of each GPU's processing power (20 of the 132 processing units on an H800) just to manage communication.
 
 That last one is my favorite. They gave up some of their compute on purpose so the rest of it could be used more efficiently.
 
@@ -72,23 +72,23 @@ In January 2026, DeepSeek published a paper introducing something called Engram.
 
 What matters about those lookups is that they're predictable. The system can tell from the input tokens exactly which entries it's going to need, so it can go fetch a few small pieces of the table ahead of time.
 
-Now look at that the way a storage person would. Ordinary model weights need to sit in very fast memory, because the model is doing math with them constantly. But if a big part of the model is data you can fetch selectively and predictably, that part doesn't have to occupy the most expensive memory in the machine.
+Now look at that the way a storage person would. Ordinary model weights need to sit in very fast memory, because the model can call on any of them at any moment. But if a big part of the model is data you can fetch selectively and predictably, that part doesn't have to occupy the most expensive memory in the machine.
 
 The version AMD demonstrated has three pieces: a 552-billion-parameter mixture-of-experts backbone, a 196-billion-parameter Engram table, and a 14-billion-parameter drafting model that helps speed up token generation.
 
 The backbone is squeezed down hard with quantization, which stores each weight using fewer bits, and that's what lets it fit in the desktop's unified memory. Its mixture-of-experts design helps on the speed side, because only a small part of the model has to do any work for a given token.
 
-The Engram table, about 135 GB in its compressed form, sits on an NVMe SSD.
+You might ask why the idle experts can't go out to the SSD too. The trouble is that the model picks its experts in the middle of the computation, so they all have to be sitting in memory, ready to go. The Engram entries are different, because you know which ones you need before any of the math starts. That means they can be prefetched.
+
+So the Engram table, about 135 GB in its compressed form, sits on an NVMe SSD.
 
 A few caveats. The backbone is quantized down to about 2 bits per weight, which is aggressive, and I'd like to see independent testing of how its answers compare to a higher-precision version. AMD's 32 tokens per second also leans on that small drafting model and comes from one short test prompt. With the drafter turned off, the inference software's own published numbers put the same chip at about 20. And a desktop with 192 GB of unified memory is not cheap. A 192 GB system built on the processor AMD tested sells for about $7,300.
 
-I still think it's remarkable. Techniques that were worked out for enormous AI clusters are now putting enormous models within reach of a hobbyist.
+I still think it's remarkable. The habit of mind that got more out of hobbled chips in the data center shows up again here. Figure out what really needs the expensive resource, and put everything else somewhere cheaper. This time the result fits on a desk.
 
 ## The Irony
 
-It's hard to miss the irony here.
-
-Rules meant to limit China's access to advanced hardware may have helped create an environment that rewarded efficiency. Some of what came out of it is now benefiting people far from China, including hobbyists running AI on their own computers.
+Rules meant to limit China's access to advanced hardware may have helped create an environment that rewarded efficiency. Some of what came out of it is now benefiting people far from China, including people running AI on their own computers.
 
 I want to be careful, though. We can't know how DeepSeek's designs would have turned out without the export rules, and their success doesn't tell us whether those rules are doing what they were meant to do. Companies with all the hardware they want have good reasons to chase efficiency too, because electricity and cooling cost real money.
 
@@ -98,7 +98,7 @@ When you can afford to buy more hardware, buying it is often the rational decisi
 
 ## Beyond the Data Center
 
-I think these ideas are going to show up in places that have nothing to do with export controls. I expect more capable AI on ordinary personal computers and private agents that never touch the cloud. I also expect things that used to need a rack of expensive infrastructure to become practical for a small business or a single developer.
+I think these ideas are going to show up in places that have nothing to do with export controls, like private AI agents that run on an ordinary computer and never touch the cloud.
 
 Scarcity doesn't guarantee innovation. Squeeze hard enough and sometimes you just can't do what you set out to do.
 
