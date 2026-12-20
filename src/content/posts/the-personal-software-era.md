@@ -28,7 +28,7 @@ tags:
 
 A post from my friend Fred (<a href="https://x.com/NixFred/status/2134384792191840441" target="_blank" rel="noopener">@NixFred</a>) crystallized something I've been thinking about for a while.
 
-Fred is flying to New Jersey on Monday. He wanted to use the plane's Starlink connection to track his own flight and see what he was flying over, but he wanted something more interesting than the usual moving map.
+As I write this, Fred is getting ready to fly to New Jersey on Monday. He wanted to use the plane's Starlink connection to track his own flight and see what he was flying over, but he wanted something more interesting than the usual moving map.
 
 So he built it.
 
@@ -70,7 +70,7 @@ The internet expanded our access to software. Smartphones put it in our pockets.
 
 Of course, programmers and hobbyists have been creating software for themselves for decades. Spreadsheets, macros, scripts, and home automation are all part of that tradition.
 
-What's changing isn't the existence of personal software. It's the threshold at which creating it becomes worthwhile, and the number of people capable of doing so.
+Creating personal software now requires far less time and effort, putting it within reach of many more people.
 
 We're entering what I think of as the **Personal Software Era**: an era in which software increasingly adapts to the individual rather than requiring the individual to adapt to the software.
 
@@ -103,8 +103,6 @@ The technology follows the idea.
 And as the effort required to act on an idea diminishes, I find myself pursuing things that I might previously have dismissed as not worth the trouble.
 
 Not everything needs to be a business. Not everything needs to last. Not everything needs to impress anyone else.
-
-An audience of one is enough.
 
 Vibe coding was never the destination. It was the gateway drug to the vibe life.
 
