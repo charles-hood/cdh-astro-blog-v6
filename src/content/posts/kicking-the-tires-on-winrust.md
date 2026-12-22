@@ -2,6 +2,7 @@
 author: "Charles Hood"
 pubDatetime: 2026-12-22T22:02:28.000Z
 title: "Kicking the Tires on WinRust"
+ogImage: "https://charleshood.net/blog-images/kicking-the-tires-on-winrust/media/og-card.jpg"
 description: "I tested the ARM version of WinRust, a Windows desktop rewritten in Rust, in a sealed-off virtual machine. I also got a fix merged and filed two bug reports."
 draft: false
 tags:
@@ -12,17 +13,8 @@ tags:
   - "Claude Code"
 ---
 
-<img src="/blog-images/kicking-the-tires-on-winrust/media/start-menu-square.png" alt="The WinRust Start menu open over a Windows 11 desktop: a dark panel with a search box, a mod store entry and an alphabetical list of apps" style="float: right; margin: 0 0 20px 20px; width: 250px; height: 250px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" class="winrust-start-img">
-
-<style>
-@media (max-width: 768px) {
-  .winrust-start-img {
-    width: 150px !important;
-    height: 150px !important;
-    margin: 0 0 15px 15px !important;
-  }
-}
-</style>
+<img src="/blog-images/kicking-the-tires-on-winrust/media/old-truck-new-motor.jpg" alt="Painting of a rusty old teal pickup in a garage with its hood up: a small, shiny new electric motor sits in the engine bay while the greasy old engine hangs from a hoist beside it" width="1536" height="1024" style="width: 100%; height: auto; margin: 0 0 8px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+<p style="text-align: center; font-size: 0.85em; opacity: 0.75; margin: 0 0 24px 0; text-wrap: balance;"><em>New motor, same old truck. (AI concept art.)</em></p>
 
 This afternoon a friend sent me a DM on X with a link to <a href="https://x.com/itsharmanjot/status/2135397706088783943" target="_blank" rel="noopener">a post</a> that opened with "Microsoft is NEVER going to live this down." Somebody had rebuilt the Windows desktop in Rust, it said, with file search that's 185 times faster and "8x less RAM." I was intrigued, especially by those numbers, so I thought I'd check it out.
 
@@ -54,6 +46,18 @@ The install took just under a minute. After a restart WinRust's desktop came up,
 
 <img src="/blog-images/kicking-the-tires-on-winrust/media/before-after-desktop.png" alt="Two Windows 11 desktops side by side with the same wallpaper: on the left the stock light taskbar with centered icons, on the right WinRust's dark taskbar" style="width: 100%; height: auto; margin: 0 0 8px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
 <p style="text-align: center; font-size: 0.85em; opacity: 0.75; margin: 0 0 24px 0; text-wrap: balance;"><em>Stock Windows on the left, WinRust on the right.</em></p>
+
+<img src="/blog-images/kicking-the-tires-on-winrust/media/start-menu-square.png" alt="The WinRust Start menu open over a Windows 11 desktop: a dark panel with a search box, a mod store entry and an alphabetical list of apps" style="float: right; margin: 0 0 20px 20px; width: 250px; height: 250px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" class="winrust-start-img">
+
+<style>
+@media (max-width: 768px) {
+  .winrust-start-img {
+    width: 150px !important;
+    height: 150px !important;
+    margin: 0 0 15px 15px !important;
+  }
+}
+</style>
 
 At a glance it still looks like Windows 11 with a dark taskbar. The file manager has tabs, Alt+Space brings up a search box, and Ctrl+Shift+Esc opens WinRust's own Task Manager. Nothing crashed after the restart. (Windows Terminal did crash once during the install, and I can't say whose fault that was.)
 
